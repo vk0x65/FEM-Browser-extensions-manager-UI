@@ -33,7 +33,7 @@ Users should be able to:
 
 ### Links
 
-- Live Site URL: [live site URL](#)
+- Live Site URL: [live site URL](https://vk0x65.github.io/FEM-Browser-extensions-manager-UI/)
 
 ## My Process
 
